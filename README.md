@@ -75,17 +75,6 @@ Windows판은 받은 exe를 더블클릭하면 바로 실행되고, Android판�
 - 게임이 끝난 뒤에는 양쪽 화면 모두 툴이 그대로 남아 있어, 실행했던 게임 위치에서 바로 이어서 고를 수 있습니다.
 - 게임 중 다른 화면을 실수로 터치해도 조작이 넘어가지 않도록 터치 잠금을 켜고 끌 수 있습니다.
 
-## 다운로드와 실행
-
-**설치는 필요 없습니다. 파일 하나만 받아서 바로 실행하면 됩니다.**
-Python 같은 다른 프로그램을 따로 설치할 필요도 없습니다.
-
-맨 위 **다운로드** 링크를 누르면 바로 받아집니다.
-Windows판과 Android판 모두 [같은 다운로드 페이지](https://github.com/kkoolung-lee/ArcadePreview/releases/tag/v0.74)에 있습니다.
-
-- **Windows**: [ArcadePreview-0.74.exe 받기](https://github.com/kkoolung-lee/ArcadePreview/releases/download/v0.74/ArcadePreview-0.74.exe) — 받아서 더블클릭하면 바로 실행됩니다.
-- **Android**: [ArcadePreview-0.74.apk 받기](https://github.com/kkoolung-lee/ArcadePreview/releases/download/v0.74/ArcadePreview-0.74.apk) — 받아서 설치하면 됩니다.
-
 ## 사용법
 
 ### 처음 한 번만 하면 되는 준비
