@@ -2,13 +2,13 @@
 
 ## ⬇ 다운로드
 
-### [Windows용 받기 — ArcadePreview-0.74.exe](https://github.com/kkoolung-lee/ArcadePreview/releases/download/v0.74/ArcadePreview-0.74.exe)
+### [Windows용 받기 — ArcadePreview-0.75.exe](https://github.com/kkoolung-lee/ArcadePreview/releases/download/v0.75/ArcadePreview-0.75.exe)
 
-### [Android용 받기 — ArcadePreview-0.74.apk](https://github.com/kkoolung-lee/ArcadePreview/releases/download/v0.74/ArcadePreview-0.74.apk)
+### [Android용 받기 — ArcadePreview-0.75.apk](https://github.com/kkoolung-lee/ArcadePreview/releases/download/v0.75/ArcadePreview-0.75.apk)
 
 위 링크를 누르면 바로 다운로드됩니다. 설치는 필요 없습니다.
 Windows판은 받은 exe를 더블클릭하면 바로 실행되고, Android판은 받은 APK를 설치하면 됩니다.
-두 파일 모두 [같은 다운로드 페이지](https://github.com/kkoolung-lee/ArcadePreview/releases/tag/v0.74)에 있습니다.
+두 파일 모두 [같은 다운로드 페이지](https://github.com/kkoolung-lee/ArcadePreview/releases/tag/v0.75)에 있습니다.
 
 ---
 
@@ -62,7 +62,7 @@ Windows판은 받은 exe를 더블클릭하면 바로 실행되고, Android판�
 
 |  | Windows판 | Android판 |
 | --- | --- | --- |
-| 실행 파일 | `ArcadePreview-0.74.exe` 하나만 받아 더블클릭 | `ArcadePreview-0.74.apk`를 설치 |
+| 실행 파일 | `ArcadePreview-0.75.exe` 하나만 받아 더블클릭 | `ArcadePreview-0.75.apk`를 설치 |
 | 게임 실행 | 옵션에서 RetroArch(FBNeo 코어)나 MAME 실행 파일을 지정. 기본 실행기를 **자동 (FBNeo 우선 · 없으면 MAME)** 으로 두면 게임마다 알맞은 쪽으로 실행 | 설치된 RetroArch(FBNeo 코어) 또는 MAME4droid를 자동으로 찾아 실행 |
 | 화면 조절 | 3칸 경계를 끌어 비율 조절 | 3칸 비율 조절에 더해, 칸 안에서도 두 손가락으로 캐비넷과 박스아트 크기를 조절하고 목록 글자와 선택 칸 크기도 바꿀 수 있음 |
 | 조작 | 마우스·키보드. 즐겨찾기는 F 키 또는 우클릭 | 터치, 방향키·A/B/X/Y·Start/Select |
@@ -87,7 +87,7 @@ Windows판은 받은 exe를 더블클릭하면 바로 실행되고, Android판�
 
 ### Windows판
 
-1. `ArcadePreview-0.74.exe`를 실행합니다.
+1. `ArcadePreview-0.75.exe`를 실행합니다.
 2. 상단 열기 메뉴에서 `gamelist.xml`을 열거나, **롬 폴더 열기 (XML 없이)** 로 롬 폴더를 고릅니다.
    폴더를 창에 끌어놓아도 됩니다.
 3. 옵션에서 RetroArch나 MAME 실행 파일을 지정합니다.
